@@ -3,10 +3,10 @@
 Summary:	A python based HTML parser/tokenizer based on the WHATWG HTML5 specification
 Name:		python-%{modulename}
 Version:	1.1
-Release:	5
+Release:	6
 Group:		Development/Python
 License:	MIT
-URL:		https://code.google.com/p/html5lib/
+URL:		https://pypi.org/project/html5lib/
 BuildArch:	noarch
 Source0:	https://github.com/html5lib/html5lib-python/archive/%{version}.tar.gz
 # unblock compilation on python 3.14
